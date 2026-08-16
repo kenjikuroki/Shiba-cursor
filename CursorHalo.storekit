@@ -1,0 +1,40 @@
+{
+  "identifier" : "A1B2C3D4",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+    {
+      "displayPrice" : "8.99",
+      "familyShareable" : false,
+      "internalID" : "CH0000000001",
+      "localizations" : [
+        {
+          "description" : "Spotlight, click ripple, all five colours and every display mode.",
+          "displayName" : "Cursor Halo — Unlock everything",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "スポットライト、クリック波紋、5色すべて、全表示モード。",
+          "displayName" : "カーソルスポット — すべて解放",
+          "locale" : "ja_JP"
+        }
+      ],
+      "productID" : "com.kuroki.cursorhalo.pro",
+      "referenceName" : "Pro Unlock",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "0000000000",
+    "_developerTeamID" : "QQ3U7MH9P9",
+    "_lastSynchronizedDate" : 0
+  },
+  "subscriptionGroups" : [
+
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
